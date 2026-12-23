@@ -89,3 +89,4 @@ article section p b,article .bl b{font-weight:500;color:var(--ink)}
 .brand svg{height:28px;width:28px}.brand{gap:11px}@media(max-width:600px){.brand svg{height:24px;width:24px}.brand{gap:9px}}
 
 .mh p .ob{color:#EDEBE4}
+.mh p{font-size:clamp(17px,1.55vw,22px);max-width:40ch}.mh p .s2{display:block}
