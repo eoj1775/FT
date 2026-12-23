@@ -90,3 +90,4 @@ article section p b,article .bl b{font-weight:500;color:var(--ink)}
 
 .mh p .ob{color:#EDEBE4}
 .mh p{font-size:clamp(17px,1.55vw,22px);max-width:40ch}.mh p .s2{display:block}
+.mh p .s1{display:block;max-width:34ch;text-wrap:balance}
