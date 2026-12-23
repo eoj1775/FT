@@ -89,3 +89,11 @@ article section p b,article .bl b{font-weight:500;color:var(--ink)}
 .brand svg{height:28px;width:28px}.brand{gap:11px}@media(max-width:600px){.brand svg{height:24px;width:24px}.brand{gap:9px}}
 
 .mh p .ob{color:#EDEBE4}
+
+.mh .wrap.bs{position:absolute;left:0;right:0;bottom:clamp(22px,4.2vh,40px)}
+.mh .bs p{margin:0;max-width:none;font:400 12px/1.5 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:#A19F98;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.mh .bs .q{color:#EDEBE4}.mh .bs .q::before{content:"";display:inline-block;width:6px;height:6px;background:#FF3B30;margin-right:10px;transform:translateY(-1px)}
+.mh .bs .e{text-transform:none;letter-spacing:.02em;font-size:13px;user-select:all}
+@media(max-width:640px){.mh .bs p{font-size:11px}.mh .bs .e{font-size:12px}}
+.mh .wrap.bs{bottom:0;max-width:none;padding-top:56px;padding-bottom:clamp(22px,4.2vh,40px);background:linear-gradient(rgba(8,9,10,0),rgba(8,9,10,.9) 62%)}
+@media(max-width:640px){.mh .bs .e{color:#BDBAB2}}
