@@ -9,8 +9,8 @@ const step=()=>{if(li>=lines.length){h.classList.remove('typing');try{sessionSto
 const l=lines[li];if(ci<l.length){ci++;}else{li++;ci=0;if(li<lines.length){}}
 const done=lines.slice(0,li).join('<br>');const cur=li<lines.length?lines[li].slice(0,ci):'';
 live.innerHTML=(done?(done+(li<lines.length?'<br>':'')):'')+cur+'<span class="cur"></span>';
-const ch=ci>0&&li<lines.length?lines[li][ci-1]:'';let dl=58+Math.random()*48;if(Math.random()<.22)dl*=.62;if(ch===' ')dl+=50+Math.random()*70;
-setTimeout(step,li>=lines.length?0:(ci===0?420:dl));};live.innerHTML='<span class="cur"></span>';setTimeout(step,550);});}
+const ch=ci>0&&li<lines.length?lines[li][ci-1]:'';let dl=54+Math.random()*44;if(Math.random()<.22)dl*=.62;if(ch===' ')dl+=40+Math.random()*60;
+setTimeout(step,li>=lines.length?0:(ci===0?420:dl));};live.innerHTML='<span class="cur"></span>';setTimeout(step,500);});}
 
 {const mh=document.querySelector('.mh');if(mh){const c=mh.querySelector('canvas.c'),g=mh.querySelector('canvas.g'),h1=mh.querySelector('h1 .ghost')||mh.querySelector('h1'),ds=mh.querySelector('p');
 const qp=new URLSearchParams(location.search),num=(k,d)=>qp.has(k)?+qp.get(k):d;
