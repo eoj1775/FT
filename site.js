@@ -1,14 +1,14 @@
 {const b=document.querySelector('.mb'),n=document.getElementById('mnav');if(b&&n){b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));b.textContent=o?'Menu':'Close';document.body.classList.toggle('menu-open',!o);});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true')b.click();});}}
 {const hs=[...document.querySelectorAll('h1.ty')];const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 hs.forEach(h=>{const lines=h.dataset.lines.split('|'),live=h.querySelector('.live'),key='ft-typed:'+location.pathname+':'+h.dataset.lines;
-const full=()=>{live.innerHTML=lines.map(l=>l.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))).join('<br>')+'<span class="cur"></span>'};
+const full=()=>{live.innerHTML=lines.map(l=>l.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))).join('<br class="lb">')+'<span class="cur"></span>'};
 let seen=false;try{seen=/forwardtheory\.com$/.test(location.hostname)&&sessionStorage.getItem(key)}catch(e){}
 if(rm||seen){full();return}
 h.classList.add('typing');let li=0,ci=0,out='';
 const step=()=>{if(li>=lines.length){h.classList.remove('typing');try{sessionStorage.setItem(key,'1')}catch(e){};return}
 const l=lines[li];if(ci<l.length){ci++;}else{li++;ci=0;if(li<lines.length){}}
-const done=lines.slice(0,li).join('<br>');const cur=li<lines.length?lines[li].slice(0,ci):'';
-live.innerHTML=(done?(done+(li<lines.length?'<br>':'')):'')+cur+'<span class="cur"></span>';
+const done=lines.slice(0,li).join('<br class="lb">');const cur=li<lines.length?lines[li].slice(0,ci):'';
+live.innerHTML=(done?(done+(li<lines.length?'<br class="lb">':'')):'')+cur+'<span class="cur"></span>';
 const ch=ci>0&&li<lines.length?lines[li][ci-1]:'';let dl=54+Math.random()*44;if(Math.random()<.22)dl*=.62;if(ch===' ')dl+=40+Math.random()*60;
 setTimeout(step,li>=lines.length?0:(ci===0?420:dl));};live.innerHTML='<span class="cur"></span>';setTimeout(step,500);});}
 
@@ -18,7 +18,7 @@ const rm=matchMedia('(prefers-reduced-motion: reduce)').matches||qp.has('still')
 let S=null,raf=0,t0=0,on=true;
 const box=el=>{const r=document.createRange();r.selectNodeContents(el);return r.getBoundingClientRect()};
 function geo(){const r=mh.getBoundingClientRect(),w=r.width,h=r.height,a=box(h1),b=box(ds),wide=w>=760;let cx,cy,R;
-if(wide){R=Math.min(h*num('rh',.6),w*num('rw',.34));cx=w*num('cx',.69);cy=h*num('cy',.5)}
+if(wide){R=Math.min(h*num('rh',.5),w*num('rw',.34));cx=w*num('cx',.74);cy=h*num('cy',.63)}
 else{R=w*.7;cx=w*.6;cy=Math.max(b.bottom-r.top+R*.78,h*.66)}
 return{w,h,cx,cy,R,lw:Math.max(.9,Math.min(1.4,w*.00078)),dot:Math.max(5.5,Math.min(9,w*.0055))}}
 function draw(ph,rev){const s=S,d=c.width/s.w,x=c.getContext('2d'),y=g.getContext('2d');
