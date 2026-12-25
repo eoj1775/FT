@@ -94,3 +94,8 @@ article section p b,article .bl b{font-weight:500;color:var(--ink)}
 @media(min-width:760px){.mh.hero h1,.hero.mh h1{font-size:clamp(46px,6.1vw,98px)}}
 @media(min-width:760px){.mh.hero h1,.hero.mh h1{font-size:clamp(44px,5.5vw,80px);white-space:nowrap;max-width:none}.mh h1 br.lb{display:none}}
 .mh p{max-width:46ch}.mh p .s1{max-width:44ch}
+
+.ft .fg{display:flex;justify-content:space-between;align-items:flex-start;gap:20px 40px;flex-wrap:wrap}
+.ft .fi{text-align:right;font-size:13px;line-height:1.75;color:#A19F98}
+.ft .fi p{margin:0}.ft .fi a{color:inherit;text-decoration:none;border-bottom:1px solid #2c2d30}.ft .fi a:hover{color:#EDEBE4}
+@media(max-width:640px){.ft .fi{text-align:left;width:100%}}
