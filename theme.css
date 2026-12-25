@@ -107,3 +107,4 @@ article section p b,article .bl b{font-weight:500;color:var(--ink)}
 .ft .disc{border-top:0;padding-top:0;margin-top:22px;max-width:none;font-size:11px;color:#6f6e69}
 @media(max-width:640px){.ft .fi{justify-content:flex-start;flex-direction:column;gap:4px}}
 .ft .fi a{font:inherit;letter-spacing:inherit}
+.mh p br.mb{display:none}@media(max-width:560px){.mh p br.mb{display:inline}}
