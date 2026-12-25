@@ -19,7 +19,7 @@ let S=null,raf=0,t0=0,on=true;
 const box=el=>{const r=document.createRange();r.selectNodeContents(el);return r.getBoundingClientRect()};
 function geo(){const r=mh.getBoundingClientRect(),w=r.width,h=r.height,a=box(h1),b=box(ds),wide=w>=760;let cx,cy,R;
 if(wide){R=Math.min(h*num('rh',.5),w*num('rw',.34));cx=w*num('cx',.74);cy=h*num('cy',.63)}
-else{R=w*.7;cx=w*.6;cy=Math.max(b.bottom-r.top+R*.78,h*.66)}
+else{R=w*.7;cx=w*.6;cy=Math.max(b.bottom-r.top+R*.78+34,h*.68)}
 return{w,h,cx,cy,R,lw:Math.max(.9,Math.min(1.4,w*.00078)),dot:Math.max(5.5,Math.min(9,w*.0055))}}
 function draw(ph,rev){const s=S,d=c.width/s.w,x=c.getContext('2d'),y=g.getContext('2d');
 for(const[o,k,lw,m]of[[x,d,s.lw*d,1],[y,G,1,1.5]]){o.clearRect(0,0,o.canvas.width,o.canvas.height);
