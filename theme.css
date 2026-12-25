@@ -93,3 +93,4 @@ article section p b,article .bl b{font-weight:500;color:var(--ink)}
 .mh p .s1{display:block;max-width:34ch;text-wrap:balance}
 @media(min-width:760px){.mh.hero h1,.hero.mh h1{font-size:clamp(46px,6.1vw,98px)}}
 @media(min-width:760px){.mh.hero h1,.hero.mh h1{font-size:clamp(44px,5.5vw,80px);white-space:nowrap;max-width:none}.mh h1 br.lb{display:none}}
+.mh p{max-width:46ch}.mh p .s1{max-width:44ch}
